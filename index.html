@@ -1,1 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Viagens Sustentáveis</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <h1>Guia de Viagens Sustentáveis</h1>
+        <p>Explore o mundo de forma responsável com nossas dicas e destinos ecológicos para reduzir seu impacto ambiental enquanto viaja</p>
+        <a href="#dicas" class="btn">Ver Dicas</a>
+    </header>
+    
+    <section class="intro">
+        <h2>Por que Viajar de Forma Sustentável?</h2>
+        <p>O turismo sustentável é uma forma de viajar que respeita o meio ambiente, as comunidades locais e a cultura dos destinos visitados. Ao adotar práticas sustentáveis, você pode reduzir significativamente sua pegada de carbono e contribuir para a preservação dos lugares que visita para as gerações futuras.</p>
+    </section>
+    
+    <section class="destinations">
+        <h2>Destinos Ecológicos em Destaque</h2>
+        
+        <div class="destinations-grid">
+            <div class="destination-card">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d03e4d47-e993-4044-b4b3-9608f1f8a416.png" alt="Paisagem montanhosa com trilhas e vegetação exuberante na Costa Rica, um dos destinos mais sustentáveis do mundo" class="destination-img">
+                <div class="destination-content">
+                    <h3>Costa Rica</h3>
+                    <p>Líder em turismo sustentável, com 98% de sua energia proveniente de fontes renováveis e mais de 25% de seu território protegido como parques nacionais e reservas.</p>
+                </div>
+            </div>
+            
+            <div class="destination-card">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c79863d9-299e-4fa4-bc55-5b7dbf62dd93.png" alt="Hospedagem ecológica em meio à floresta tropical na Islândia com geotermia e arquitetura sustentável" class="destination-img">
+                <div class="destination-content">
+                    <h3>Islândia</h3>
+                    <p>Pioneira em energia geotérmica e hidrelétrica, oferecendo experiências de ecoturismo em paisagens vulcânicas e geleiras impressionantes.</p>
+                </div>
+            </div>
+            
+            <div class="destination-card">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4ea3cc4a-aab9-45ff-866c-a506825c1ac9.png" alt="Vila tradicional em Butão rodeada por montanhas e natureza preservada, mostrando o compromisso com o turismo responsável" class="destination-img">
+                <div class="destination-content">
+                    <h3>Butão</h3>
+                    <p>O único país com carbono negativo no mundo, onde o turismo é cuidadosamente regulado para proteger a cultura local e o meio ambiente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="dicas">
+        <h2>Dicas para Viajar de Forma Sustentável</h2>
+        
+        <div class="tips">
+            <div class="tip-card">
+                <h3>Escolha Transporte Sustentável</h3>
+                <p>Prefira trens e ônibus em vez de aviões para viagens curtas. Quando voar for necessário, considere compensar suas emissões de carbono.</p>
+            </div>
+            
+            <div class="tip-card">
+                <h3>Hospede-se em Locais Verdes</h3>
+                <p>Procure hotéis e pousadas com certificações de sustentabilidade e políticas ambientais claras.</p>
+            </div>
+            
+            <div class="tip-card">
+                <h3>Respeite a Cultura Local</h3>
+                <p>Aprenda sobre os costumes e tradições locais antes de viajar e sempre mostre respeito pelas comunidades visitadas.</p>
+            </div>
+            
+            <div class="tip-card">
+                <h3>Reduza o Uso de Plástico</h3>
+                <p>Leve sua própria garrafa de água reutilizável, canudo de metal e sacolas ecológicas para evitar plásticos descartáveis.</p>
+            </div>
+            
+            <div class="tip-card">
+                <h3>Coma Localmente</h3>
+                <p>Experimente a culinária regional, priorizando restaurantes que utilizam ingredientes locais e sazonais.</p>
+            </div>
+            
+            <div class="tip-card">
+                <h3>Deixe Sem Pegadas</h3>
+                <p>Não deixe lixo para trás e evite levar "lembranças" naturais que possam prejudicar o ecossistema.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section>
+        <h2>Calcule Seu Impacto Ambiental</h2>
+        <p>Responda ao questionário abaixo para estimar como suas escolhas de viagem afetam o meio ambiente:</p>
+        
+        <div class="carbon-quiz">
+            <div class="question" id="question1">
+                <p>1. Qual meio de transporte você mais utiliza em viagens?</p>
+                <div class="options">
+                    <button class="option" onclick="nextQuestion(1, 10)">Avião para voos longos</button>
+                    <button class="option" onclick="nextQuestion(1, 5)">Carro particular ou alugado</button>
+                    <button class="option" onclick="nextQuestion(1, 3)">Ônibus ou trem</button>
+                    <button class="option" onclick="nextQuestion(1, 1)">Bicicleta ou caminhada</button>
+                </div>
+            </div>
+            
+            <div class="question" id="question2" style="display: none;">
+                <p>2. Qual tipo de acomodação você normalmente escolhe?</p>
+                <div class="options">
+                    <button class="option" onclick="nextQuestion(2, 10)">Grandes redes hoteleiras</button>
+                    <button class="option" onclick="nextQuestion(2, 5)">Hotéis locais sem certificação</button>
+                    <button class="option" onclick="nextQuestion(2, 3)">Pousadas ou albergues ecológicos</button>
+                    <button class="option" onclick="nextQuestion(2, 1)">Camping ou hospedagem em casas locais</button>
+                </div>
+            </div>
+            
+            <div class="question" id="question3" style="display: none;">
+                <p>3. Como você costuma se alimentar durante as viagens?</p>
+                <div class="options">
+                    <button class="option" onclick="nextQuestion(3, 10)">Cadeias internacionais de fast food</button>
+                    <button class="option" onclick="nextQuestion(3, 5)">Restaurantes turísticos</button>
+                    <button class="option" onclick="nextQuestion(3, 3)">Restaurantes locais</button>
+                    <button class="option" onclick="nextQuestion(3, 1)">Mercados locais e comida caseira</button>
+                </div>
+            </div>
+            
+            <div id="quiz-result">
+                <h3>Seu Resultado</h3>
+                <p id="result-text"></p>
+                <p>Confira nossas dicas acima para descobrir como reduzir ainda mais seu impacto ambiental em futuras viagens!</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>Guia de Viagens Sustentáveis © 2023</p>
+        <p>Para mais informações sobre turismo sustentável, consulte a Organização Mundial de Turismo Sustentável.</p>
+    </footer>
+    
+    <script src="./teste.js"></script>
+</body>
+</html>
 
